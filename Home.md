@@ -1,14 +1,11 @@
 # Hello, World! ToP.
 
 ## Description
-使用したことのあるものを中心とした自身のナレッジまとめ
+Repository 全体のナレッジまとめ
 
-### Knowledge
-各 Wiki ページを参照
+### My Rules
 
-### Issues
-
-#### Label
+#### Issues Label
 標準で用意されたラベルの目的
 
 |名称|目的|
@@ -21,19 +18,19 @@
 |question|疑問がある|
 |wontfix|対応しないバグ等がある。対応しない理由を書いてクローズ|
 
-#### Pull Requests
+#### Pull Requests Prefix
 絵文字とオリジナルの意味
 
-|Emoji|記述|意味|
-|----|----|----|
-| 🐞 |`:beetle:`|バグを修正|
-| ✨ |`:sparkles:`|新機能を追加|
-| ♻️ |`:recycle:`|リファクタリングを実施|
-| 🔨 |`:hammer:`|(バグによらない)コードを修正|
-| 🎨 |`:art:`|デザイン UI/UX を修正|
-| 💚 |`:green_heart:`|テストコードを修正|
-| 🛠 |`:hammer_and_wrench:`|設定を変更|
-| 🚧 |`:construction:`|Work In Progress 作業中|
+|Prefix|Emoji|記述|意味|
+|----|----|----|----|
+|fix:| 🐞 |`:beetle:`|バグを修正|
+|feat:| ✨ |`:sparkles:`|新機能を追加|
+|refactor:| ♻️ |`:recycle:`|リファクタリングを実施|
+|-| 🔨 |`:hammer:`|(バグによらない)コードを修正|
+|-| 🎨 |`:art:`|デザイン UI/UX を修正|
+|test:| 💚 |`:green_heart:`|テストコードを修正|
+|build:| 🛠 |`:hammer_and_wrench:`|設定を変更|
+|-| 🚧 |`:construction:`|Work In Progress 作業中|
 
 ### My Template for README and Wiki
 GitHub の README や Wiki のオリジナルのテンプレート
